@@ -41,7 +41,7 @@ npm install && npm run dev
 ```
 
 ## Key Patterns
-
+**Code Documentation**: Always document non-obvious logic changes with comments
 **Filter System**: 4 filters (Time Period, Warehouse, Category, Order Status) apply to all data via query params
 **Data Flow**: Vue filters → `client/src/api.js` → FastAPI → In-memory filtering → Pydantic validation → Computed properties
 **Reactivity**: Raw data in refs (`allOrders`, `inventoryItems`), derived data in computed properties
